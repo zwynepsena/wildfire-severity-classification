@@ -1,0 +1,14 @@
+# Gecici ve sistem dosyalari
+__pycache__/
+catboost_info/
+*.log
+.DS_Store
+
+# Buyuk veri setleri ve arsivler
+*.csv
+!results/model_summary.csv
+*.zip
+
+# Indirilmis akademik referanslar
+sources/
+fireproject/
